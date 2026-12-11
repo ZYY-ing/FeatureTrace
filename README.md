@@ -1,6 +1,6 @@
-# Feature Atlas
+# FeatureTrace
 
-[在线体验](https://zyy-ing.github.io/feature-atlas/)
+[在线体验](https://zyy-ing.github.io/FeatureTrace/)
 
 面向固定源码版本的特性可视化阅读工具。提供 MRv2 EP 的 9 个分层框架、54 个源码节点。总图点击进入部署、一次批次执行、EPLB 与独立 Offload；SP 条件已合入模型入口、Runner 和通信前后处理；前向继续展开路由主线、Router 和通信分支，Prepare / Finalize 的后端调用直接在主干圆点展开。
 
@@ -18,7 +18,7 @@ npm run build
 
 ## 一次 Action 复现
 
-在 Actions 中运行 **Build and deploy Pages**。默认 `publish=false`：自动下载固定 SHA 源码文件，校验全文哈希，重新生成图谱/行号/源码文件，运行测试并构建，上传 `feature-atlas-preview` 产物；不部署。下载解压后可直接打开 `review.html`，或启动静态服务器浏览 `index.html`。确认后可手动设置 `publish=true` 部署；push 到 main 仍会自动部署。
+在 Actions 中运行 **Build and deploy Pages**。默认 `publish=false`：自动下载固定 SHA 源码文件，校验全文哈希，重新生成图谱/行号/源码文件，运行测试并构建，上传 `featuretrace-preview` 产物；不部署。下载解压后可直接打开 `review.html`，或启动静态服务器浏览 `index.html`。确认后可手动设置 `publish=true` 部署；push 到 main 仍会自动部署。
 
 本地等价命令为 `npm run reproduce`（Node 22+、curl、网络访问 GitHub）。无需 Python、PyTorch、CANN 或 NPU。普通离线浏览使用已生成的数据，不需要下载源码。
 

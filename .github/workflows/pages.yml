@@ -30,7 +30,7 @@ jobs:
         run: git diff --exit-code -- features/ep/generated
       - uses: actions/upload-artifact@v4
         with:
-          name: feature-atlas-preview
+          name: featuretrace-preview
           path: dist
       - uses: actions/upload-pages-artifact@v3
         with:
