@@ -2,9 +2,15 @@
 
 [在线体验](https://zyy-ing.github.io/FeatureTrace/)
 
+[图文介绍](docs/introduction.md) · [新增特性 skill 与用法](skills/featuretrace-add-feature/README.md) · [开发协议](docs/adding-features.md)
+
+![FeatureTrace 阅读路径](docs/assets/reading-path.svg)
+
 面向固定源码版本的特性可视化阅读工具。提供 MRv2 EP 的 9 个分层框架、54 个源码节点。总图点击进入部署、一次批次执行、EPLB 与独立 Offload；SP 条件已合入模型入口、Runner 和通信前后处理；前向继续展开路由主线、Router 和通信分支，Prepare / Finalize 的后端调用直接在主干圆点展开。
 
 ## 本地使用
+
+想加入自己的特性，可从 [featuretrace-add-feature/SKILL.md](skills/featuretrace-add-feature/SKILL.md) 开始。前端已有特性选择；新特性需要提供图谱与源码证据，并接入当前默认 EP 的生成、离线导出和 Action 流程。
 
 要求 Node.js 22+，无 npm 依赖安装步骤。
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="180" viewBox="0 0 1080 180" role="img" aria-label="从总框架到源码与笔记的阅读路径">
+<rect width="1080" height="180" fill="#f5f8fd" rx="12"/>
+<g font-family="Microsoft YaHei,Arial,sans-serif" text-anchor="middle">
+<g fill="white" stroke="#cad8ef"><rect x="20" y="35" width="230" height="110" rx="10"/><rect x="290" y="35" width="230" height="110" rx="10"/><rect x="560" y="35" width="230" height="110" rx="10"/><rect x="830" y="35" width="230" height="110" rx="10"/></g>
+<g fill="#245dbb" font-size="23" font-weight="bold"><text x="135" y="80">总框架</text><text x="405" y="80">模块与例子</text><text x="675" y="80">圆点调用链</text><text x="945" y="80">源码与行笔记</text></g>
+<g fill="#45566e" font-size="16"><text x="135" y="115">先确定阶段与特性关系</text><text x="405" y="115">理解目的、输入和输出</text><text x="675" y="115">追踪如何进入下一模块</text><text x="945" y="115">按固定版本与行号核实</text></g>
+<g fill="#7897c4" font-size="28"><text x="270" y="100">→</text><text x="540" y="100">→</text><text x="810" y="100">→</text></g>
+</g></svg>

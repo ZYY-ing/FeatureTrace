@@ -1,5 +1,7 @@
 # 添加特性
 
+编码助手可先读取仓库内 [新增特性 skill](../skills/featuretrace-add-feature/SKILL.md)，使用方式见 [skill README](../skills/featuretrace-add-feature/README.md)。前端可切换注册图谱；当前提取/生成/离线导出脚本默认 EP，接入新特性时须一并补齐生成和 CI 入口。
+
 页面与分析工具独立实现，交互布局参考 Model Atlas；未复制其源码。首版使用无运行时依赖的 ES Modules，静态部署，无需 Python/NPU 环境即可浏览。
 
 1. 在 `features/<id>/` 提供 manifest、nodes、scenes；可参考 `features/ep/spec.mjs`。节点使用稳定 id；每条边包含来源、目的和关系类型说明。
